@@ -1,16 +1,24 @@
-## Hi there 👋
+<h1 align="center">👋  Hi, I'm Aayaan Sahu </h1>
 
-<!--
-**Aayaan-Sahu/Aayaan-Sahu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Computer Science + Economics @ UIUC</h3>
 
-Here are some ideas to get you started:
+<h2 align="left">⭐️ About Me</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in interpretability in AI and RL.
+
+**LinkedIn**: https://linkedin.com/in/aayaan-sahu
+
+**Portfolio**: https://aayaansahu.me
+
+
+
+<h2 align="left">📚 Education & Coursework</h2>
+
+**Major**: Computer Science + Economics
+
+**Minor**: Statistics
+
+**Relevant Coursework**: Data Structures and Algorithms, Discrete Structures, Statistics and Probability, Economic Statistics II
+
+
+</p>
